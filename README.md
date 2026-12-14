@@ -1,4 +1,7 @@
 # EFMW Field
+
+[Complete research network](https://github.com/enuminous/Observatory/blob/main/RESEARCH_NETWORK.md) · [Observe Unity Observatory](https://enuminous.github.io/Observatory/)
+
 ## What the field means — and what remains to be proven
 
 **Matthew Chenoweth Wright · Monolithic LLC · November 10, 2026**
